@@ -1,0 +1,9 @@
+import pandas as pd
+
+# Read the CSV file
+data = pd.read_csv('data.csv')
+
+# Get the number of rows
+number_of_rows = data.shape[0]
+
+print(f'The number of rows in the CSV file is: {number_of_rows}')

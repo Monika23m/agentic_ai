@@ -1,0 +1,14 @@
+[
+  {
+    "instruction": "How can I update my shipping address?",
+    "response": "Log in to your account, go to 'My Addresses', and click 'Edit' on your shipping address."
+  },
+  {
+    "instruction": "What are your business hours?",
+    "response": "Our support team is available Monday to Friday, from 9 AM to 5 PM IST."
+  },
+  {
+    "instruction": "How do I cancel my subscription?",
+    "response": "Click on 'Manage Subscription' in your account dashboard, then select 'Cancel'."
+  }
+]

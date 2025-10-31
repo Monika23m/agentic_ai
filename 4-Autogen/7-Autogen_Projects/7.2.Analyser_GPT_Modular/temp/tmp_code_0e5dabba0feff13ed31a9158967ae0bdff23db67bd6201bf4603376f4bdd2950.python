@@ -1,0 +1,21 @@
+import pandas as pd
+import matplotlib.pyplot as plt
+
+# Load the iris dataset
+data = pd.read_csv('iris.csv')
+
+# Check the first few rows of the data to understand its structure
+print(data.head())
+
+# Count the number of occurrences of each flower species
+species_counts = data['species'].value_counts()
+
+# Plotting the distribution of flower species
+species_counts.plot(kind='bar', color='skyblue', alpha=0.7)
+plt.title('Distribution of Flower Species in Iris Dataset')
+plt.xlabel('Species')
+plt.ylabel('Count')
+plt.xticks(rotation=45)
+plt.tight_layout()
+plt.show()
+print("Graph generated successfully.")
